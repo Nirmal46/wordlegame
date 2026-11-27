@@ -1,0 +1,218 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    background: #fff;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+}
+
+button {
+    font: inherit;
+}
+
+.app-shell {
+    width: min(100%, 520px);
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 0 16px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.topbar {
+    width: 100%;
+    height: 62px;
+    display: grid;
+    grid-template-columns: 44px 1fr 44px;
+    align-items: center;
+    text-align: center;
+}
+
+.topbar h1 {
+    margin: 0;
+    font-size: 29px;
+    letter-spacing: 5px;
+    font-weight: 800;
+}
+
+.icon-button {
+    border: 0;
+    background: transparent;
+    color: #444;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.divider {
+    width: 100%;
+    border-top: 1px solid #d3d6da;
+}
+
+.subtitle {
+    margin: 15px 0 12px;
+    font-size: 13px;
+    color: #666;
+    text-align: center;
+}
+
+.board {
+    display: grid;
+    gap: 5px;
+    margin: 6px auto 26px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(5, 58px);
+    gap: 5px;
+}
+
+.tile {
+    width: 58px;
+    height: 58px;
+    border: 2px solid #d3d6da;
+    display: grid;
+    place-items: center;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.tile.filled {
+    border-color: #878a8c;
+}
+
+.tile.active {
+    border-color: #878a8c;
+}
+
+.tile.correct,
+.key.correct {
+    background: #6aaa64;
+    border-color: #6aaa64;
+    color: white;
+}
+
+.tile.present,
+.key.present {
+    background: #c9b458;
+    border-color: #c9b458;
+    color: white;
+}
+
+.tile.absent,
+.key.absent {
+    background: #787c7e;
+    border-color: #787c7e;
+    color: white;
+}
+
+.keyboard {
+    width: 100%;
+    max-width: 500px;
+    display: grid;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.key-row {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.key {
+    height: 54px;
+    min-width: 30px;
+    flex: 1;
+    max-width: 43px;
+    border: 0;
+    border-radius: 4px;
+    background: #d3d6da;
+    color: #222;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0 4px;
+}
+
+.key:active {
+    transform: scale(.96);
+}
+
+.key.wide {
+    max-width: 66px;
+    font-size: 11px;
+}
+
+footer {
+    margin-top: 22px;
+    color: #888;
+    font-size: 11px;
+}
+
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .45);
+    display: grid;
+    place-items: center;
+    padding: 20px;
+}
+
+.modal {
+    width: min(100%, 330px);
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    text-align: center;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, .2);
+}
+
+.modal h2 {
+    margin: 0 0 8px;
+}
+
+.solution {
+    display: block;
+    font-size: 25px;
+    letter-spacing: 5px;
+    margin: 12px 0 20px;
+}
+
+.restart-button {
+    border: 0;
+    background: #538d4e;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+@media (max-width: 390px) {
+    .row {
+        grid-template-columns: repeat(5, 52px);
+        gap: 4px;
+    }
+
+    .tile {
+        width: 52px;
+        height: 52px;
+    }
+
+    .key {
+        height: 48px;
+        min-width: 25px;
+        font-size: 12px;
+    }
+}
