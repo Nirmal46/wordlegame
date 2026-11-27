@@ -53,3 +53,4 @@ Record your screen with QuickTime Player (File → New Screen Recording) or macO
 6. Show the project structure and run `npm run build`.
 
 Suggested duration: 3–5 minutes. See `WALKTHROUGH_SCRIPT.md`.
+# wordlegame
