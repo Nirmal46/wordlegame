@@ -55,3 +55,4 @@ Record your screen with QuickTime Player (File → New Screen Recording) or macO
 Suggested duration: 3–5 minutes. See `WALKTHROUGH_SCRIPT.md`.
 # wordlegame
 # wordlegame
+# wordlegame
